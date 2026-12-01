@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midnight Red — The Agent's Excuse</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background: #0b0710;
+    color: #f5efe8;
+    font-family: Georgia, "Times New Roman", serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    max-width: 640px;
+    width: 100%;
+    border: 1px solid #3a1520;
+    border-radius: 16px;
+    padding: 40px 36px 32px;
+    background: linear-gradient(180deg, #160a12 0%, #0b0710 100%);
+    box-shadow: 0 0 0 1px #000, 0 24px 60px rgba(0, 0, 0, .6);
+    text-align: center;
+  }
+  .badge {
+    display: inline-block;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: #ff5a5a;
+    border: 1px solid #ff5a5a;
+    border-radius: 999px;
+    padding: 6px 14px;
+    margin-bottom: 28px;
+  }
+  .badge .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ff2d2d;
+    margin-right: 8px;
+    vertical-align: 1px;
+  }
+  h1 {
+    font-size: 15px;
+    font-weight: normal;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    color: #b9a8b0;
+    margin-bottom: 20px;
+  }
+  blockquote {
+    font-size: 30px;
+    line-height: 1.45;
+    font-style: italic;
+  }
+  blockquote .red { color: #ff5a5a; font-style: normal; }
+  .meta {
+    margin-top: 28px;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    color: #8d7a84;
+    line-height: 1.8;
+  }
+  .meta .time { color: #e8c87a; }
+  footer {
+    margin-top: 24px;
+    font-size: 12px;
+    color: #6b5a63;
+    letter-spacing: .08em;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge"><span class="dot"></span>Build: failing</span>
+    <h1>The agent&rsquo;s midnight excuse</h1>
+    <blockquote>
+      &ldquo;the build was already <span class="red">red</span> when I got here.&rdquo;
+    </blockquote>
+    <p class="meta">
+      <span class="time">00:00</span> &middot; agent on duty &middot; build still red<br>
+      no commit harmed &middot; no test blamed &middot; it was like that when I arrived
+    </p>
+    <footer>MIDNIGHT RED BUILD &middot; FUNNIEST AGENT EXCUSE</footer>
+  </main>
+</body>
+</html>
